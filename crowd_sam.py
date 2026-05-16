@@ -1,5 +1,4 @@
-# sam xu
-# blk 3
+# sam ;3
 
 import math
 import random
